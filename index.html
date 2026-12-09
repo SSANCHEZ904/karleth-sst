@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profesional SST · Karleth Escobar</title>
+<link rel="icon" type="image/png" href="img/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://karleth.sebastin200820.workers.dev/">
+<meta property="og:image" content="https://karleth.sebastin200820.workers.dev/img/hero.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="es_CO">
+<meta property="og:title" content="Profesional SST · Karleth Escobar">
+<meta property="og:description" content="Asesoría en Seguridad y Salud en el Trabajo: diseño, implementación y auditoría del SG-SST.">
+<meta name="theme-color" content="#14243A">
+<meta name="description" content="Asesoría en Seguridad y Salud en el Trabajo: diseño, implementación y auditoría del SG-SST. Ingeniera Industrial, Magíster en Salud Ocupacional y Seguridad Industrial, con licencia SST vigente.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#14243A;--navy2:#1E3350;--navy3:#2A4467;--sand:#E7D9C4;--sand2:#F3ECE1;--tan:#B8976B;--white:#FFFFFF;--ink:#1D2633;--muted:#4A5566;--line:#E3DDD3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+html,body{overflow-x:clip}
+body{font-family:Poppins,system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.65;font-weight:400;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+section{padding:96px 0}
+.eyebrow{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--tan);font-weight:600;margin-bottom:14px}
+h1,h2{font-weight:300;letter-spacing:-.015em;line-height:1.12;color:var(--navy)}
+h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin-bottom:16px}
+h2 b{font-weight:500}
+h3{font-weight:500;color:var(--navy);line-height:1.3}
+.lead{color:var(--muted);font-size:1.02rem;max-width:640px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 26px;border-radius:6px;font:500 .92rem Poppins,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:.2s;letter-spacing:.01em}
+.btn-primary{background:var(--navy);color:#fff}.btn-primary:hover{background:var(--navy3)}
+.btn-sand{background:var(--sand);color:var(--navy)}.btn-sand:hover{background:#fff}
+.btn-ghost{background:transparent;color:var(--navy);border:1.5px solid var(--navy)}.btn-ghost:hover{background:var(--navy);color:#fff}
+.btn-ghost-light{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}.btn-ghost-light:hover{background:#fff;color:var(--navy)}
+.btn-sm{padding:10px 18px;font-size:.84rem}
+.link-cta{display:inline-flex;align-items:center;gap:8px;font-weight:500;color:var(--navy);text-decoration:none;border-bottom:1.5px solid var(--tan);padding-bottom:2px}
+.link-cta:hover{color:var(--tan)}
+.ic{width:20px;height:20px;flex:0 0 20px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:36px;height:36px}
+.short{display:none}
+.brand b{white-space:nowrap;font-weight:600;letter-spacing:.12em;font-size:.9rem;color:var(--navy)}
+.brand span{display:block;font-size:.66rem;letter-spacing:.08em;color:var(--muted);font-weight:400}
+.navlinks{display:flex;gap:26px;font-size:.86rem}
+.navlinks a{text-decoration:none;color:var(--muted)}
+.navlinks a:hover{color:var(--navy)}
+
+/* HERO */
+.hero{background:var(--navy);color:#fff;padding:0;overflow:hidden;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;align-items:stretch;min-height:620px;gap:40px}
+.hero-txt{padding:88px 0 72px;display:flex;flex-direction:column;justify-content:center}
+.hero .eyebrow{color:var(--sand)}
+.hero h1{color:#fff;font-size:clamp(2.3rem,5vw,3.6rem);margin-bottom:22px}
+.hero h1 b{font-weight:500;color:var(--sand)}
+.hero p.sub{color:rgba(255,255,255,.82);font-size:1.05rem;max-width:540px;margin-bottom:30px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:38px}
+.hero-id{display:flex;align-items:center;gap:14px;padding-top:24px;border-top:1px solid rgba(255,255,255,.16);max-width:560px}
+.hero-id b{font-weight:500;font-size:.98rem;display:block}
+.hero-id span{font-size:.86rem;color:rgba(255,255,255,.82)}
+.hero-img{position:relative;min-height:100%;margin-right:-28px}
+.hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--navy) 0%,rgba(20,36,58,0) 28%);pointer-events:none}
+
+/* CREDENTIAL BAR */
+.creds{background:var(--white);border-bottom:1px solid var(--line);padding:0}
+.creds .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.cred{display:flex;gap:14px;align-items:flex-start;padding:28px 22px;border-right:1px solid var(--line)}
+.cred:last-child{border-right:0}
+.cred .ic{color:var(--tan);width:26px;height:26px;flex-basis:26px;margin-top:2px}
+.cred b{display:block;font-weight:500;color:var(--navy);font-size:.92rem;line-height:1.35}
+.cred span{font-size:.82rem;color:var(--muted);line-height:1.45;display:block;margin-top:4px}
+
+/* SERVICES */
+.svc-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.svc-group{margin:44px 0 16px;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--navy);display:flex;align-items:center;gap:14px}
+.svc-group::after{content:"";flex:1;height:1px;background:var(--line)}
+.svc-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:26px 24px;transition:.25s;position:relative}
+.card:hover{border-color:var(--navy);box-shadow:0 14px 34px rgba(20,36,58,.08);transform:translateY(-2px)}
+.card .num{font-size:.74rem;font-weight:600;color:var(--tan);letter-spacing:.12em}
+.card h3{font-size:1.02rem;margin:10px 0 8px}
+.card p{font-size:.88rem;color:var(--muted)}
+.card.new::after{content:"Especialidad";position:absolute;top:22px;right:20px;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--navy);background:var(--sand2);padding:3px 8px;border-radius:4px}
+.svc-foot{margin-top:30px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:22px 26px;background:var(--sand2);border-radius:10px}
+.svc-foot p{font-size:.9rem;color:var(--muted)}
+.svc-foot p b{color:var(--navy);font-weight:500}
+
+/* PLANS */
+.plans{padding-top:0}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.plan{border:1px solid var(--line);border-radius:12px;padding:28px 26px;display:flex;flex-direction:column;gap:14px;background:#fff}
+.plan .who{font-weight:500;color:var(--navy);font-size:.98rem;line-height:1.35}
+.plan .who small{font-weight:400;color:var(--muted);font-size:.84rem}
+.plan .pn{display:flex;align-items:baseline;gap:10px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.plan .pn b{font-size:3rem;font-weight:300;color:var(--navy);line-height:1}
+.plan .pn span{font-size:.86rem;color:var(--muted)}
+.plan p{font-size:.9rem;color:var(--muted);flex:1}
+.plan .btn{align-self:flex-start}
+.plan:nth-child(3){background:var(--navy);border-color:var(--navy)}
+.plan:nth-child(3) .who,.plan:nth-child(3) .pn b{color:#fff}
+.plan:nth-child(3) .who small,.plan:nth-child(3) p,.plan:nth-child(3) .pn span{color:rgba(255,255,255,.8)}
+.plan:nth-child(3) .pn{border-color:rgba(255,255,255,.18)}
+.plan:nth-child(3) .btn{color:#fff;border-color:rgba(255,255,255,.6)}
+.plan:nth-child(3) .btn:hover{background:#fff;color:var(--navy)}
+
+/* TESTIMONIALS */
+.testi{background:var(--sand2)}
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+.tq{background:#fff;border-radius:10px;padding:36px 34px 30px;position:relative;border:1px solid var(--line)}
+.tq svg{width:34px;height:34px;fill:var(--sand);margin-bottom:12px}
+.tq blockquote{font-size:1rem;line-height:1.75;color:var(--ink)}
+.tq figcaption{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);display:flex;gap:12px;align-items:center}
+.tq .av{width:42px;height:42px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:500;font-size:.85rem;flex:0 0 42px}
+.tq figcaption b{display:block;font-weight:500;color:var(--navy);font-size:.92rem}
+.tq figcaption span{font-size:.8rem;color:var(--muted)}
+.t-note{margin-top:16px;font-size:.82rem;color:var(--muted)}
+
+/* OFFER */
+.offer{background:var(--navy);color:#fff;padding:72px 0}
+.offer .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.offer-img{border-radius:12px;overflow:hidden;aspect-ratio:4/5}
+.offer-img img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.offer-cta{display:flex;align-items:center;gap:22px;margin-top:26px;flex-wrap:wrap}
+.offer-cta .big{font-size:2.4rem;font-weight:300;color:var(--sand);line-height:1}
+.offer-cta .lbl{font-size:.84rem;color:rgba(255,255,255,.8)}
+.offer h2{color:#fff}
+.offer h2 b{color:var(--sand)}
+.offer p{color:rgba(255,255,255,.8);max-width:600px}
+.offer ul{list-style:none;margin-top:20px;display:grid;gap:10px}
+.offer li{display:flex;gap:10px;align-items:flex-start;font-size:.93rem;color:rgba(255,255,255,.9)}
+.offer li .ic{color:var(--sand);margin-top:3px}
+.offer .disc{margin-top:18px;font-size:.84rem;color:rgba(255,255,255,.75);border-left:2px solid var(--tan);padding-left:12px}
+.offer-box{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:30px;text-align:center}
+.offer-box .big{font-size:3rem;font-weight:300;color:var(--sand);line-height:1}
+.offer-box .lbl{font-size:.82rem;color:rgba(255,255,255,.7);margin:6px 0 22px}
+.offer-box .btn{width:100%}
+
+/* PROCESS */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:44px;border-top:1px solid var(--line)}
+.step{padding:28px 24px 0 0;position:relative}
+.step::before{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;border-radius:50%;background:var(--navy)}
+.step .n{font-size:.74rem;font-weight:600;color:var(--tan);letter-spacing:.12em}
+.step h3{font-size:1rem;margin:8px 0 6px}
+.step p{font-size:.88rem;color:var(--muted)}
+
+/* ABOUT */
+.about{background:var(--sand2)}
+.about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
+.about-img{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:4/5;background:var(--sand)}
+.about-img img{width:100%;height:100%;object-fit:cover;object-position:50% 8%}
+.about-img .tag{position:absolute;left:18px;bottom:18px;background:var(--navy);color:#fff;border-radius:8px;padding:12px 16px;font-size:.78rem;line-height:1.4}
+.about-img .tag b{display:block;font-size:.95rem;font-weight:500;color:var(--sand)}
+.about p.body{color:var(--muted);margin-bottom:14px}
+.why{display:grid;gap:14px;margin:26px 0}
+.why>div{display:flex;gap:14px;align-items:flex-start}
+.why .ic{color:var(--navy);margin-top:3px}
+.why b{font-weight:500;color:var(--navy);display:block;font-size:.95rem}
+.why span{font-size:.86rem;color:var(--muted)}
+.sectors{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.sectors span{font-size:.78rem;border:1px solid var(--line);background:#fff;border-radius:4px;padding:5px 10px;color:var(--navy)}
+.small-lbl{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--navy);margin-top:4px}
+
+/* TEACHING */
+.teach .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.teach-banner{grid-column:1/-1;border-radius:12px;overflow:hidden;aspect-ratio:21/8;margin-bottom:8px}
+.teach-banner img{width:100%;height:100%;object-fit:cover;object-position:60% 35%}
+.teach-stat{display:flex;gap:28px;margin:28px 0}
+.teach-btns{display:flex;gap:12px;flex-wrap:wrap}
+.teach-stat div b{display:block;font-size:2.4rem;font-weight:300;color:var(--navy);line-height:1}
+.teach-stat div span{font-size:.8rem;color:var(--muted)}
+.tlist{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.titem{border:1px solid var(--line);border-radius:10px;padding:22px}
+.titem h3{font-size:.96rem;margin-bottom:6px}
+.titem p{font-size:.85rem;color:var(--muted)}
+
+/* KIT */
+.kit{background:var(--navy);color:#fff}
+.kit h2{color:#fff}.kit h2 b{color:var(--sand)}
+.kit .lead{color:rgba(255,255,255,.78)}
+.kit-top{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:end}
+.kit-progress{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:26px}
+.kit-progress .big{font-size:2.6rem;font-weight:300;color:var(--sand);line-height:1}
+.kit-progress .lbl{font-size:.82rem;color:rgba(255,255,255,.72);margin:6px 0 14px}
+.pbar{height:6px;background:rgba(255,255,255,.14);border-radius:99px;overflow:hidden}
+.pbar i{display:block;height:100%;background:var(--sand);border-radius:99px}
+.cycles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.cyc{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:22px;cursor:pointer;transition:.2s;text-align:left;color:#fff;font-family:inherit}
+.cyc:hover,.cyc.on{background:rgba(255,255,255,.1);border-color:var(--sand)}
+.cyc .k{font-size:.72rem;letter-spacing:.16em;font-weight:600;color:var(--sand)}
+.cyc b{display:block;font-size:1.5rem;font-weight:300;margin:6px 0 2px}
+.cyc span{font-size:.8rem;color:rgba(255,255,255,.7)}
+.kit-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;align-items:center}
+.kit-note{font-size:.85rem;color:rgba(255,255,255,.78)}
+.kit-sub{display:grid;grid-template-columns:1.4fr 1fr 1fr auto;gap:12px;align-items:center;margin-top:28px;padding:20px 22px;border:1px dashed rgba(255,255,255,.28);border-radius:10px}
+.kit-sub b{display:block;font-weight:500;font-size:.95rem}
+.kit-sub span{font-size:.82rem;color:rgba(255,255,255,.75)}
+.kit-sub input{padding:11px 14px;border-radius:6px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font:400 .88rem Poppins,sans-serif;outline:none;min-width:0}
+.kit-sub input::placeholder{color:rgba(255,255,255,.6)}
+.kit-sub input:focus{border-color:var(--sand)}
+#kitPanel{display:none;margin-top:30px;background:#fff;color:var(--ink);border-radius:12px;padding:26px}
+#kitPanel.open{display:block}
+.toolbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+.search{flex:1 1 260px;position:relative}
+.search input{width:100%;padding:12px 16px 12px 42px;border-radius:6px;border:1.5px solid var(--line);font:400 .9rem Poppins,sans-serif;outline:none}
+.search input:focus{border-color:var(--navy)}
+.search .ic{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--muted);width:18px;height:18px}
+.only{display:flex;align-items:center;gap:8px;font-size:.85rem;cursor:pointer;color:var(--muted)}
+.ciclo{margin-top:22px}
+.ciclo h4{font-weight:600;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--navy);margin-bottom:10px}
+.std{display:grid;grid-template-columns:64px 1fr;gap:14px;padding:14px 4px;border-top:1px solid var(--line)}
+.code{font-weight:600;color:var(--tan);font-size:.86rem}
+.std-name{font-weight:500;font-size:.9rem;line-height:1.4;color:var(--navy)}
+.std-name small{display:block;font-weight:400;color:var(--muted);font-size:.76rem}
+.files{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.file{display:inline-flex;align-items:center;gap:8px;text-decoration:none;background:var(--sand2);border:1px solid var(--line);border-radius:6px;padding:6px 11px;font-size:.8rem;transition:.2s}
+.file:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+.file em{font-style:normal;font-size:.62rem;font-weight:600;color:#fff;border-radius:3px;padding:2px 5px}
+.soon{display:inline-block;margin-top:6px;font-size:.74rem;color:var(--muted);border:1px dashed var(--line);border-radius:4px;padding:3px 9px}
+.empty{text-align:center;color:var(--muted);padding:30px;display:none}
+
+/* FAQ */
+.faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px}
+details{border-top:1px solid var(--line);padding:20px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;font-weight:500;color:var(--navy);display:flex;justify-content:space-between;gap:20px;font-size:.98rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-weight:300;font-size:1.4rem;line-height:1;color:var(--tan)}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--muted);font-size:.92rem}
+
+/* CONTACT */
+.contact{background:var(--navy);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.contact h2{color:#fff}.contact h2 b{color:var(--sand)}
+.contact .lead{color:rgba(255,255,255,.78)}
+.clist{display:grid;gap:4px;margin-top:30px}
+.citem{display:flex;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.12);text-decoration:none}
+.citem .ic{color:var(--sand)}
+.citem small{display:block;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+a.citem:hover b{color:var(--sand)}
+.citem b{font-weight:400}
+.cbox{background:#fff;color:var(--ink);border-radius:12px;padding:34px}
+.cbox h3{font-size:1.2rem;margin-bottom:4px}
+.cbox p.s{font-size:.86rem;color:var(--muted);margin-bottom:12px}
+.cbox label{font-size:.78rem;font-weight:500;display:block;margin:14px 0 6px;color:var(--navy)}
+.cbox input,.cbox select,.cbox textarea{width:100%;padding:12px 14px;border-radius:6px;border:1.5px solid var(--line);background:#fff;font:400 .9rem Poppins,sans-serif;outline:none}
+.cbox input:focus,.cbox select:focus,.cbox textarea:focus{border-color:var(--navy)}
+.cbox textarea{resize:vertical;min-height:84px}
+.cbox .btn{width:100%;margin-top:20px}
+.cbox .priv{margin-top:14px;font-size:.76rem;color:var(--muted);line-height:1.5}
+.cbox .alt{display:none;margin-top:12px;font-size:.82rem}
+footer{background:#0E1A2B;color:rgba(255,255,255,.55);font-size:.8rem;padding:30px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer .fb{display:flex;align-items:center;gap:10px}
+footer img{width:28px;height:28px;background:#fff;border-radius:50%}
+.wa-float{position:fixed;right:22px;bottom:22px;width:56px;height:56px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.22);z-index:50;color:#fff}
+
+@media(max-width:960px){
+ .navlinks{display:none}
+ .hero .wrap,.about .wrap,.teach .wrap,.faq .wrap,.contact .wrap,.offer .wrap,.kit-top{grid-template-columns:1fr}
+ .hero-txt{padding:56px 0 10px}
+ .hero-img{min-height:440px;margin:0 -28px}
+ .hero-img::after{background:linear-gradient(180deg,var(--navy) 0%,rgba(20,36,58,0) 22%)}
+ .creds .wrap{grid-template-columns:1fr 1fr}
+ .cred:nth-child(2){border-right:0}
+ .cred{border-bottom:1px solid var(--line)}
+ .svc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .steps,.cycles{grid-template-columns:1fr 1fr}
+ .kit-sub{grid-template-columns:1fr}
+ .tgrid,.tlist,.pgrid{grid-template-columns:1fr}
+ .teach-banner{aspect-ratio:16/10}
+ .offer-img{aspect-ratio:1/1}
+ section{padding:68px 0}
+}
+@media(max-width:560px){
+ .wrap{padding:0 20px}
+ .hero-img{margin:0 -20px}
+ .svc-grid,.creds .wrap,.steps{grid-template-columns:1fr}
+ .cred{border-right:0}
+ .brand span{display:none}
+ .brand b{letter-spacing:.06em;font-size:.82rem}
+ nav .full{display:none} nav .short{display:inline}
+ nav .btn-sm{padding:9px 12px;font-size:.78rem}
+ .std{grid-template-columns:1fr;gap:2px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+ <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></symbol>
+ <symbol id="i-lic" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></symbol>
+ <symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></symbol>
+ <symbol id="i-teach" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1"/><path d="M8 20l4-4 4 4"/></symbol>
+ <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol>
+ <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+ <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h6"/></symbol>
+ <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></symbol>
+ <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+ <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></symbol>
+ <symbol id="i-ig" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+ <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></symbol>
+ <symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></symbol>
+ <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+ <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+</svg>
+
+<nav><div class="wrap">
+  <a class="brand" href="#inicio"><img src="img/logo.png" alt="Logo Profesional SST"><div><b>PROFESIONAL SST</b><span>Karleth Escobar · Asesoría SG-SST</span></div></a>
+  <div class="navlinks"><a href="#servicios">Servicios</a><a href="#planes">Planes</a><a href="#sobre-mi">Trayectoria</a><a href="#docencia">Docencia</a><a href="#kit">Kit 0312</a><a href="#preguntas">Preguntas</a></div>
+  <a class="btn btn-primary btn-sm" href="#contacto"><span class="full">Solicitar cotización</span><span class="short">Cotizar</span></a>
+</div></nav>
+
+<header class="hero" id="inicio"><div class="wrap">
+  <div class="hero-txt">
+    <div class="eyebrow">Asesoría en Seguridad y Salud en el Trabajo</div>
+    <h1>Gestión del SG-SST con <b>criterio técnico</b> y respaldo legal</h1>
+    <p class="sub">Acompaño a las empresas a diseñar, implementar y mantener su Sistema de Gestión de Seguridad y Salud en el Trabajo, cumplir la Resolución 0312 de 2019 y gestionar sus riesgos con soluciones prácticas y documentación lista para auditoría.</p>
+    <div class="hero-btns">
+      <a class="btn btn-sand" href="#diagnostico"><svg class="ic"><use href="#i-cal"/></svg>Reunión de orientación sin costo</a>
+      <a class="btn btn-ghost-light" href="#servicios">Ver servicios</a>
+    </div>
+    <div class="hero-id"><div><b>Karleth Escobar</b><span>Ingeniera Industrial · Magíster en Salud Ocupacional y Seguridad Industrial · Licencia SST vigente</span></div></div>
+  </div>
+  <div class="hero-img"><img src="img/hero.webp" alt="Ingeniera Karleth Escobar, Profesional SST"></div>
+</div></header>
+
+<div class="creds"><div class="wrap">
+  <div class="cred"><svg class="ic"><use href="#i-cap"/></svg><div><b>Magíster en Salud Ocupacional y Seguridad Industrial</b><span>Ingeniera Industrial</span></div></div>
+  <div class="cred"><svg class="ic"><use href="#i-lic"/></svg><div><b>Licencia SST vigente</b><span>Res. 202630002944 de 2026 · Válida en todo el país hasta 2036</span></div></div>
+  <div class="cred"><svg class="ic"><use href="#i-brief"/></svg><div><b>58 % → 98 % en estándares mínimos</b><span>Resultado logrado en una institución de salud · 8 empresas asesoradas</span></div></div>
+  <div class="cred"><svg class="ic"><use href="#i-teach"/></svg><div><b>Docente en formación técnica en SST</b><span>Programa Técnico Laboral en SST · IFC – COMFACOR</span></div></div>
+</div></div>
+
+<section id="servicios"><div class="wrap">
+  <div class="svc-head">
+    <div><div class="eyebrow">Servicios profesionales</div><h2>Soluciones para cada etapa <b>de su SG-SST</b></h2></div>
+    <p class="lead" style="max-width:420px">Servicios a la medida de cada empresa, con entregables técnicos y honorarios ajustados a su tamaño y nivel de riesgo.</p>
+  </div>
+  <div class="svc-group">Gestión del SG-SST</div>
+  <div class="svc-grid">
+    <div class="card"><div class="num">01</div><h3>Diagnóstico del SG-SST</h3><p>Evaluación de estándares mínimos con informe de brechas y plan de acción priorizado.</p></div>
+    <div class="card"><div class="num">02</div><h3>Diseño e implementación</h3><p>Construcción o actualización completa del sistema: política, matrices, programas y procedimientos.</p></div>
+    <div class="card"><div class="num">03</div><h3>Responsable externa del SG-SST</h3><p>Gestión mensual del sistema: indicadores, comités, reportes a la ARL y mejora continua.</p></div>
+    <div class="card"><div class="num">04</div><h3>Auditoría interna</h3><p>Verificación del sistema antes de visitas del Ministerio del Trabajo, la ARL o sus clientes.</p></div>
+  </div>
+  <div class="svc-group">Salud laboral y formación</div>
+  <div class="svc-grid">
+    <div class="card new"><div class="num">05</div><h3>Investigación de accidentes y enfermedades laborales</h3><p>Análisis técnico de causas y exposición, con plan de intervención para evitar nuevos casos.</p></div>
+    <div class="card new"><div class="num">06</div><h3>Reintegro y reincorporación laboral</h3><p>Retorno seguro al trabajo tras una incapacidad o con restricciones médicas: puesto, plan y seguimiento.</p></div>
+    <div class="card"><div class="num">07</div><h3>Capacitación empresarial</h3><p>Inducción, COPASST, Comité de Convivencia, brigadas y temas a la medida de sus peligros.</p></div>
+    <div class="card"><div class="num">08</div><h3>Asesoría puntual</h3><p>Revisión de documentos, respuesta a requerimientos y acompañamiento uno a uno.</p></div>
+  </div>
+  <div class="svc-foot">
+    <p><b>¿No sabe por dónde empezar?</b> En una reunión de orientación gratuita de 20 minutos identificamos qué necesita su empresa.</p>
+    <a class="btn btn-primary" href="#contacto">Solicitar cotización</a>
+  </div>
+</div></section>
+
+<section class="plans" id="planes"><div class="wrap">
+  <div class="svc-head">
+    <div><div class="eyebrow">Según la Resolución 0312 de 2019</div><h2>¿Qué le exige la norma <b>a su empresa?</b></h2></div>
+    <p class="lead" style="max-width:440px">La norma define cuántos estándares mínimos debe cumplir cada empresa según su número de trabajadores y su nivel de riesgo. Identifique su grupo y solicite una propuesta ajustada a él.</p>
+  </div>
+  <div class="pgrid">
+    <div class="plan"><div class="who">Hasta 10 trabajadores<br><small>Riesgo I, II o III</small></div><div class="pn"><b>7</b><span>estándares mínimos</span></div><p>Un sistema proporcional, sencillo de mantener y enfocado en lo que realmente exige la norma a una microempresa.</p><a class="btn btn-ghost btn-sm" href="https://wa.me/573182827140?text=Hola%20Karleth%2C%20mi%20empresa%20tiene%20hasta%2010%20trabajadores%20%28riesgo%20I%2C%20II%20o%20III%29.%20Quiero%20una%20propuesta%20para%20el%20SG-SST%20de%207%20est%C3%A1ndares." target="_blank" rel="noopener">Cotizar para mi empresa</a></div>
+    <div class="plan"><div class="who">De 11 a 50 trabajadores<br><small>Riesgo I, II o III</small></div><div class="pn"><b>21</b><span>estándares mínimos</span></div><p>Un sistema más completo, con comité, capacitación, evaluaciones médicas e indicadores de seguimiento.</p><a class="btn btn-ghost btn-sm" href="https://wa.me/573182827140?text=Hola%20Karleth%2C%20mi%20empresa%20tiene%20entre%2011%20y%2050%20trabajadores%20%28riesgo%20I%2C%20II%20o%20III%29.%20Quiero%20una%20propuesta%20para%20el%20SG-SST%20de%2021%20est%C3%A1ndares." target="_blank" rel="noopener">Cotizar para mi empresa</a></div>
+    <div class="plan"><div class="who">Más de 50 trabajadores<br><small>o cualquier tamaño con riesgo IV o V</small></div><div class="pn"><b>60</b><span>estándares mínimos</span></div><p>El sistema de gestión completo, con todos los estándares de los ciclos Planear, Hacer, Verificar y Actuar.</p><a class="btn btn-ghost btn-sm" href="https://wa.me/573182827140?text=Hola%20Karleth%2C%20mi%20empresa%20tiene%20m%C3%A1s%20de%2050%20trabajadores%20o%20riesgo%20IV/V.%20Quiero%20una%20propuesta%20para%20el%20SG-SST%20de%2060%20est%C3%A1ndares." target="_blank" rel="noopener">Cotizar para mi empresa</a></div>
+  </div>
+  <p class="t-note">Las unidades de producción agropecuaria con hasta 10 trabajadores en riesgo I, II o III tienen un grupo propio de 3 estándares. Cada propuesta define alcance, entregables, tiempos y honorarios según su punto de partida.</p>
+</div></section>
+
+<section class="testi"><div class="wrap">
+  <div class="eyebrow">Lo que dicen las empresas</div>
+  <h2>Resultados que <b>generan confianza</b></h2>
+  <div class="tgrid">
+    <figure class="tq">
+      <svg viewBox="0 0 24 24"><path d="M9.6 6C6 7.4 4 10.4 4 14.3V18h6v-6H7.2c.2-2.4 1.5-4 3.6-5zM19.6 6C16 7.4 14 10.4 14 14.3V18h6v-6h-2.8c.2-2.4 1.5-4 3.6-5z"/></svg>
+      <blockquote>Su trabajo técnico y compromiso con la mejora continua contribuyeron de manera decisiva a fortalecer nuestra cultura de prevención. Agradecemos especialmente la orientación entregada al personal y la calidad en la ejecución de las actividades.</blockquote>
+      <figcaption><div class="av">MB</div><div><b>María Beltrán</b><span>Gerente General · Servicios Soluciones OPC Service S.A.S.</span></div></figcaption>
+    </figure>
+    <figure class="tq">
+      <svg viewBox="0 0 24 24"><path d="M9.6 6C6 7.4 4 10.4 4 14.3V18h6v-6H7.2c.2-2.4 1.5-4 3.6-5zM19.6 6C16 7.4 14 10.4 14 14.3V18h6v-6h-2.8c.2-2.4 1.5-4 3.6-5z"/></svg>
+      <blockquote>Destacamos su compromiso, responsabilidad y alto nivel profesional, demostrando liderazgo, conocimiento técnico y una verdadera vocación por la prevención. Su gestión aportó orden, cumplimiento normativo y fortalecimiento de nuestra cultura de seguridad.</blockquote>
+      <figcaption><div class="av">CR</div><div><b>Caren Lorena Robayo Cuevas</b><span>Representante Legal · Super Cárnicos San Luis S.A.S.</span></div></figcaption>
+    </figure>
+  </div>
+  <p class="t-note">Extractos de cartas de agradecimiento por la implementación del SG-SST.</p>
+</div></section>
+
+<section class="offer" id="diagnostico"><div class="wrap">
+  <div class="offer-img"><img src="img/offer.webp" alt="Karleth Escobar en una reunión con un cliente"></div>
+  <div>
+    <div class="eyebrow" style="color:var(--sand)">Primer paso sin compromiso</div>
+    <h2>Reunión de orientación <b>sin costo</b></h2>
+    <p>Una reunión virtual para conocer su empresa y orientarle sobre el camino a seguir.</p>
+    <ul>
+      <li><svg class="ic"><use href="#i-check"/></svg>Conozco la situación actual de su empresa en SST.</li>
+      <li><svg class="ic"><use href="#i-check"/></svg>Identificamos sus necesidades generales y prioridades.</li>
+      <li><svg class="ic"><use href="#i-check"/></svg>Le presento los servicios que se ajustan a su caso.</li>
+    </ul>
+    <div class="offer-cta">
+      <div><div class="big">20 min</div><div class="lbl">Virtual · Sin costo · Sin compromiso</div></div>
+      <a class="btn btn-sand" href="https://wa.me/573182827140?text=Hola%20Karleth%2C%20quiero%20agendar%20la%20reuni%C3%B3n%20de%20orientaci%C3%B3n%20sin%20costo%20%2820%20minutos%29" target="_blank" rel="noopener"><svg class="ic"><use href="#i-cal"/></svg>Agendar por WhatsApp</a>
+    </div>
+    <p class="disc">Es un primer acercamiento: no constituye una asesoría ni reemplaza el servicio de Diagnóstico del SG-SST, que incluye la evaluación técnica completa de los estándares mínimos.</p>
+  </div>
+</div></section>
+
+<section id="como-trabajo"><div class="wrap">
+  <div class="eyebrow">Metodología</div>
+  <h2>Un proceso <b>claro y ordenado</b></h2>
+  <div class="steps">
+    <div class="step"><div class="n">01</div><h3>Reunión de orientación</h3><p>Encuentro sin costo para conocer su empresa y sus necesidades.</p></div>
+    <div class="step"><div class="n">02</div><h3>Propuesta</h3><p>Alcance, entregables, tiempos y honorarios claros desde el inicio.</p></div>
+    <div class="step"><div class="n">03</div><h3>Ejecución</h3><p>Desarrollo de la documentación y acompañamiento en la puesta en marcha.</p></div>
+    <div class="step"><div class="n">04</div><h3>Seguimiento</h3><p>Verificación de resultados y ajustes para la mejora continua.</p></div>
+  </div>
+</div></section>
+
+<section class="about" id="sobre-mi"><div class="wrap">
+  <div class="about-img"><img src="img/about.webp" alt="Karleth Escobar con elementos de protección personal"><div class="tag"><b>Licencia SST</b>Válida en todo el territorio nacional</div></div>
+  <div>
+    <div class="eyebrow">Trayectoria</div>
+    <h2>Detrás de Profesional SST hay <b>una ingeniera con experiencia</b></h2>
+    <p class="body">Soy Karleth Escobar, Ingeniera Industrial y Magíster en Salud Ocupacional y Seguridad Industrial. He liderado la gestión de seguridad y salud en el trabajo en una institución de salud, llevando su cumplimiento de estándares mínimos del 58 % al 98 %, y asesoro de forma independiente a empresas de diferentes sectores y niveles de riesgo.</p>
+    <div class="why">
+      <div><svg class="ic"><use href="#i-shield"/></svg><div><b>Criterio técnico y legal</b><span>Cada recomendación se sustenta en la normativa colombiana vigente.</span></div></div>
+      <div><svg class="ic"><use href="#i-doc"/></svg><div><b>Entregables listos para auditoría</b><span>Documentación estructurada, práctica y fácil de mantener.</span></div></div>
+      <div><svg class="ic"><use href="#i-user"/></svg><div><b>Atención directa</b><span>Usted trabaja conmigo, sin intermediarios. Virtual en todo el país y presencial en Córdoba.</span></div></div>
+    </div>
+    <div class="small-lbl">Sectores atendidos</div>
+    <div class="sectors"><span>Salud</span><span>Construcción</span><span>Manufactura y metalmecánica</span><span>Transporte y logística</span><span>Comercio y servicios</span><span>Educación y entidades públicas</span><span>Agroindustria y alimentos</span></div>
+    <div style="margin-top:28px"><a class="link-cta" href="#contacto">Hablemos de su empresa <svg class="ic" style="width:16px;height:16px"><use href="#i-arrow"/></svg></a></div>
+  </div>
+</div></section>
+
+<section class="teach" id="docencia"><div class="wrap">
+  <div class="teach-banner"><img src="img/teach.webp" alt="Karleth Escobar presentando indicadores del SG-SST a un grupo"></div>
+  <div>
+    <div class="eyebrow">Docencia</div>
+    <h2>Docente que lleva <b>la empresa al aula</b></h2>
+    <p class="lead">Soy docente del programa Técnico Laboral en Seguridad y Salud en el Trabajo del IFC – COMFACOR, donde oriento diferentes asignaturas del plan de estudios. Enseño desde la práctica: trabajo a diario con sistemas de gestión reales, y eso llega al aula en casos, ejercicios y las mismas herramientas que hoy usan las empresas. Así, el estudiante llega a su práctica y a su primer empleo preparado para responder.</p>
+    <div class="teach-stat"><div><b>+500</b><span>estudiantes formados en programas técnicos en SST</span></div><div style="border-left:1px solid var(--line);padding-left:28px"><b style="font-size:1.1rem;font-weight:500;line-height:1.3;padding-top:6px">Magíster con licencia SST</b><span>formación académica y ejercicio profesional activo</span></div></div>
+    <div class="teach-btns"><a class="btn btn-primary" href="https://wa.me/573182827140?text=Hola%20Karleth%2C%20represento%20a%20una%20instituci%C3%B3n%20educativa%20y%20quiero%20hablar%20sobre%20su%20vinculaci%C3%B3n%20como%20docente." target="_blank" rel="noopener">Vincularme como docente</a>
+    <a class="btn btn-ghost" href="https://wa.me/573182827140?text=Hola%20Karleth%2C%20quiero%20invitarla%20a%20dictar%20un%20taller%20o%20conferencia." target="_blank" rel="noopener">Invitarme a un taller o conferencia</a></div>
+  </div>
+  <div class="tlist">
+    <div class="titem"><h3>Docencia en programas de SST</h3><p>Programas técnicos laborales y de formación para el trabajo, con asignaturas del área de Seguridad y Salud en el Trabajo.</p></div>
+    <div class="titem"><h3>Aprendizaje basado en casos reales</h3><p>Investigación de accidentes, matriz de peligros (GTC 45), estándares mínimos y medicina preventiva y del trabajo, aplicados a situaciones de empresa.</p></div>
+    <div class="titem"><h3>Material académico propio</h3><p>Guías, talleres y formatos técnicos para clase, como el kit de 60 plantillas de la Resolución 0312 que comparto de forma gratuita.</p></div>
+    <div class="titem"><h3>Talleres, cursos cortos y conferencias</h3><p>Para instituciones educativas, gremios y eventos como la Semana de la Seguridad y Salud en el Trabajo.</p></div>
+  </div>
+</div></section>
+
+<section class="kit" id="kit"><div class="wrap">
+  <div class="kit-top">
+    <div>
+      <div class="eyebrow" style="color:var(--sand)">Recurso gratuito</div>
+      <h2>Kit de plantillas <b>Resolución 0312 de 2019</b></h2>
+      <p class="lead">Formatos editables en Word y Excel, organizados por los 60 estándares mínimos y elaborados con criterio técnico por una profesional con licencia. Con instrucciones, ejemplos y cálculos automáticos.</p>
+    </div>
+    <div class="kit-progress"><div class="big" id="kitN">0</div><div class="lbl" id="kitL">de 60 estándares con plantilla disponible</div><div class="pbar"><i id="pfill"></i></div></div>
+  </div>
+  <div class="cycles" id="cycles"></div>
+  <div class="kit-actions">
+    <button class="btn btn-sand" id="kitBtn" type="button"><svg class="ic"><use href="#i-dl"/></svg>Explorar y descargar plantillas</button>
+    <a class="btn btn-ghost-light" href="https://drive.google.com/drive/folders/1KhyVWjJRmjQ42HDpcWZpA2pqpGKFmIRx" target="_blank" rel="noopener">Abrir carpeta en Drive</a>
+    <span class="kit-note">¿Necesita que las ajuste a su empresa? <a href="#contacto" style="color:var(--sand)">Escríbame</a>.</span>
+  </div>
+  <form class="kit-sub" id="kform">
+    <div><b>Reciba un aviso cuando actualice las plantillas</b><span>Le escribo cuando una norma cambie y el kit se actualice. Es opcional: las descargas son libres.</span></div>
+    <input id="kn" placeholder="Su nombre" aria-label="Su nombre">
+    <input id="ke" placeholder="Empresa o cargo (opcional)" aria-label="Empresa o cargo">
+    <button class="btn btn-sand btn-sm" type="submit">Avisarme por WhatsApp</button>
+  </form>
+  <div id="kitPanel">
+    <div class="toolbar">
+      <div class="search"><svg class="ic"><use href="#i-search"/></svg><input id="q" type="search" placeholder="Buscar estándar o plantilla (ej. COPASST, matriz, 2.4.1)"></div>
+      <label class="only"><input type="checkbox" id="only"> Solo con plantilla</label>
+    </div>
+    <div id="stds"></div>
+    <div class="empty" id="empty">No se encontraron estándares con esa búsqueda.</div>
+  </div>
+</div></section>
+
+<section class="faq" id="preguntas"><div class="wrap">
+  <div>
+    <div class="eyebrow">Preguntas frecuentes</div>
+    <h2>Resolvemos sus <b>dudas</b></h2>
+    <p class="lead">Si tiene otra pregunta, escríbame y la resolvemos juntos.</p>
+    <div style="margin-top:24px"><a class="btn btn-primary" href="#contacto">Hacer una consulta</a></div>
+  </div>
+  <div>
+    <details><summary>¿Qué diferencia hay entre la reunión de orientación y el Diagnóstico del SG-SST?</summary><p>La reunión de orientación es gratuita, virtual y de máximo 20 minutos: conozco la situación de su empresa, identifico sus necesidades generales y le presento los servicios que se ajustan a su caso. El Diagnóstico del SG-SST es un servicio profesional: evalúo uno a uno los estándares mínimos que le aplican y le entrego un informe de brechas con un plan de acción priorizado.</p></details>
+    <details><summary>¿Cuánto tiempo toma implementar el SG-SST?</summary><p>Depende del tamaño de la empresa, su nivel de riesgo y el punto de partida. En la reunión de orientación le doy una estimación, y en la propuesta queda un cronograma con entregables y fechas.</p></details>
+    <details><summary>¿Qué pasa si mi empresa no cumple los estándares mínimos?</summary><p>Queda expuesta a sanciones del Ministerio del Trabajo y, sobre todo, a mayores riesgos y costos ante un accidente o una enfermedad laboral. Un SG-SST bien implementado protege a los trabajadores y a la empresa.</p></details>
+    <details><summary>¿Puede ser la responsable del SG-SST de mi empresa?</summary><p>Sí. Como profesional con licencia SST vigente puedo asumir el diseño, la implementación y el mantenimiento del sistema como responsable externa, con seguimiento mensual.</p></details>
+    <details><summary>¿Atiende empresas fuera de Montería?</summary><p>Sí. Atiendo de forma virtual en todo el país y de forma presencial en Montería y otros municipios de Córdoba, según el servicio.</p></details>
+    <details><summary>¿Cómo se definen los honorarios?</summary><p>Cada cotización es personalizada según el tamaño de la empresa, el número de trabajadores, el nivel de riesgo y el alcance del servicio.</p></details>
+    <details><summary>¿Las plantillas del kit tienen costo?</summary><p>No. Son de descarga gratuita. Si desea que las adapte a su empresa o que acompañe su implementación, puede solicitar una cotización.</p></details>
+  </div>
+</div></section>
+
+<section class="contact" id="contacto"><div class="wrap">
+  <div>
+    <div class="eyebrow" style="color:var(--sand)">Contacto</div>
+    <h2>Hablemos de <b>su empresa</b></h2>
+    <p class="lead">Atención personalizada. Escríbame y le responderé lo antes posible.</p>
+    <div class="clist">
+      <a class="citem" href="https://wa.me/573182827140" target="_blank" rel="noopener"><svg class="ic"><use href="#i-phone"/></svg><div><small>WhatsApp</small><b>318 282 7140</b></div></a>
+      <a class="citem" href="mailto:profesionalsstcol@gmail.com"><svg class="ic"><use href="#i-mail"/></svg><div><small>Correo</small><b>profesionalsstcol@gmail.com</b></div></a>
+      <a class="citem" href="https://www.instagram.com/profesional_sst/" target="_blank" rel="noopener"><svg class="ic"><use href="#i-ig"/></svg><div><small>Instagram</small><b>@profesional_sst</b></div></a>
+      <div class="citem"><svg class="ic"><use href="#i-pin"/></svg><div><small>Ubicación</small><b>Montería, Córdoba · Atención virtual en todo el país</b></div></div>
+    </div>
+  </div>
+  <form class="cbox" id="cform">
+    <h3>Solicite su cotización</h3>
+    <p class="s">Complete los datos y se abrirá WhatsApp con su mensaje listo para enviar.</p>
+    <label for="n">Nombre</label><input id="n" required placeholder="Su nombre">
+    <label for="e">Empresa y cargo</label><input id="e" placeholder="Ej.: Gerente de (empresa)">
+    <label for="s">¿Qué necesita?</label>
+    <select id="s">
+      <option>Reunión de orientación sin costo (20 min)</option><option>Diagnóstico del SG-SST</option><option>Diseño e implementación del SG-SST</option>
+      <option>Responsable externa del SG-SST</option><option>Auditoría interna</option><option>Investigación de accidentes o enfermedades laborales</option>
+      <option>Reintegro y reincorporación laboral</option><option>Capacitación empresarial</option><option>Vinculación como docente o formación académica</option><option>Asesoría puntual</option><option>Otro</option>
+    </select>
+    <label for="m">Mensaje</label><textarea id="m" placeholder="Número de trabajadores, sector, ciudad y lo que necesita"></textarea>
+    <button class="btn btn-primary" type="submit">Enviar por WhatsApp</button>
+    <p class="priv">Sus datos se usan únicamente para responder su solicitud y no se comparten con terceros, conforme a la Ley 1581 de 2012. Puede pedir su actualización o eliminación escribiendo a profesionalsstcol@gmail.com.</p>
+    <p class="alt" id="wa-alt"></p>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <span class="fb"><img src="img/logo.png" alt="">© 2026 Profesional SST · Karleth Escobar</span>
+  <span>Asesoría en Seguridad y Salud en el Trabajo · Montería, Colombia</span>
+</div></footer>
+
+<a class="wa-float" href="https://wa.me/573182827140" target="_blank" rel="noopener" aria-label="WhatsApp">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3M12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2C2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8M20.5 3.5C18.2 1.2 15.2 0 12 0 5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.4"/></svg>
+</a>
+
+<script>
+const F={indsg:["Matriz de indicadores del SG-SST (estructura, proceso y resultado)", "xlsx", "1UnJR09j8zpTIm3ojSDu4xXwN2g7DmM22"],audprog:["Programa y plan de auditoría interna", "docx", "1-skgrgpgslYhuZT1OuOSl--6SH-K6M7_"],audinf:["Informe de auditoría interna", "docx", "1SjNYi2rHFZeT_ehl7bpDEE8H7wYgFvEQ"],revdir:["Acta de revisión por la alta dirección", "docx", "1_kGsg1AiW-3n2W2V-IHPtcV_rC0bMe1B"],acpm:["Matriz ACPM y plan de mejoramiento", "xlsx", "10YGmnTS_ZGp1QVx0SdwuyI8Pe_KETqkP"],procacpm:["Procedimiento de acciones correctivas, preventivas y de mejora", "docx", "1ehhJlmNKlfh0wIAb7TAEBrGQvT3Rx9_K"],perfil:["Perfil sociodemográfico y condiciones de salud", "xlsx", "1Rj3MI2eg36snV4mFHdv_9ySpVdIVl0yM"],pyp:["Programa de promoción, prevención y estilos de vida saludables", "docx", "1GIRoUkCs2_jSSLCYDBWb1XM9NKZ-2-lD"],profes:["Profesiograma", "xlsx", "1VbLNesFH0xVsjiHrpUef-OeEjTajtBMm"],procemo:["Procedimiento de evaluaciones médicas y custodia de historias clínicas", "docx", "1Pi3CRuM7vqR8SABnYrOLf0BR-MCCZDgw"],ctlemo:["Control de evaluaciones médicas ocupacionales", "xlsx", "1xToDYk1lENsELSToMNUcsG_cTFM75Rf2"],restr:["Seguimiento a restricciones y recomendaciones", "docx", "1-Ft-_6triuKK-sB2OOsWWM6UJcw68Cy4"],saneam:["Inspección de saneamiento básico y residuos", "xlsx", "1-MqJ71IoQruBdpkqrCD7g-x4MNsugErT"],reporte:["Procedimiento de reporte de AT y EL", "docx", "1jIngL_hpYgW_a3A933_ZURRfy0jE0W22"],invest:["Formato de investigación de incidentes y accidentes", "docx", "1ArtSDhlxxxCz7VsSojOZME2blOT_fXnq"],indic:["Registro de AT, EL y ausentismo con indicadores", "xlsx", "1CY8YGK05qBmw8D3NzzI1Xx_IfBkm1rrf"],procipvr:["Procedimiento de identificación de peligros (GTC 45)", "docx", "1KkXMJsK3Vyza4Dk7imEwHt4fcIwR2wO3"],ipvr:["Matriz IPVR GTC 45", "xlsx", "1znIG4qPsjmOEGLXlxGMbeE53rbvNFqlH"],quim:["Inventario de sustancias químicas", "xlsx", "11YeKtPOXAFQD9t4eQqVLodfg6UHdOrfw"],medic:["Programa y registro de mediciones ambientales", "xlsx", "1kwV0h4ucqsGo3jKx4zyxbofAv51P79o_"],interv:["Plan de intervención y verificación de controles", "xlsx", "1yQ32zOTa8IUy_GM2btnPLsFFBVFrorqr"],ats:["Análisis de trabajo seguro (ATS)", "docx", "1yKDBvyJofzOZaF_eZBreOKQX4_vHsWOD"],mtto:["Programa de mantenimiento preventivo", "xlsx", "1bEotv5dPk1vrc27OLShvcyinJen9wg1E"],epp:["Matriz y registro de entrega de EPP", "xlsx", "1zAawxbWknGUshl9g5BdeZe8Vo1UuSxO2"],pemerg:["Plan de prevención, preparación y respuesta ante emergencias", "docx", "18qqAVaNkjiFSidyfx5tQ4O3AzB-HPHNL"],brig:["Conformación, entrenamiento y dotación de la brigada", "xlsx", "12VgK80XUmN2TYl7a10AAruZjY6MHPkaz"],
+ resp:["Asignación de responsable del SG-SST","docx","1xBbAxH3JMMYqG4eB-InPJk2_NMrQDHby"],
+ roles:["Roles y responsabilidades del SG-SST y PESV","docx","1qApVvutwyeynEp54IydL8OJBnuRe4vwZ"],
+ recursos:["Asignación de recursos para el SG-SST","docx","1HlXBTsvnnKdIndXooviXDHVjZT9jdZvk"],
+ afil:["Control de afiliación a seguridad social","xlsx","11QgzQTMXyJVbpLfvRSSnbYX961rIgj3i"],
+ alto:["Identificación de trabajadores de alto riesgo","xlsx","1z_Mm1xN2lw4k4cq-uhBZJgEU4i1dalb6"],
+ copasst:["Kit de conformación del COPASST","docx","1cuwygDsetG9vCE-PwEwKApChDy0BMp_4"],
+ capcop:["Plan de capacitación del COPASST","xlsx","1WaOkRmGSzL3sYxkhbohJ-l4zkOujVOl2"],
+ ccl:["Kit de conformación del Comité de Convivencia (Res. 3461/2025)","docx","1ClwMXDV7ts_VgVYs068s-hVMgyUMPyin"],
+ capac:["Programa y cronograma de capacitación","xlsx","16cXPqo3lmeP8vqXRIn5gG13xANDgV--F"],
+ indmod:["Modelo de programa de inducción y reinducción","docx","1tOAnuJ_9API6rIJ8j2QF7GVIaLAZtVdY"],
+ pol:["Política y objetivos del SG-SST y PESV","docx","1MJcZ8_f7FqCrPLCfmXK4wq07OTE6GU2b"],
+ diag:["Lista de chequeo para diagnóstico inicial","docx","1OGecUXstIN1I8ac7VyVoTkJyCTMrSgAh"],
+ plan:["Plan anual de trabajo","xlsx","19zLK4kCy_Zn3ROZj7PmChlmVvvPevqjV"],
+ docproc:["Procedimiento de control de documentos y registros","docx","1oR3K4OwAnA25yAN80akhaXMApYOfyEPr"],
+ maestro:["Listado maestro de documentos","xlsx","1sLJxeB6j92UHszxJb8XCxG8Q1J7m6Ahc"],
+ rendic:["Formato de rendición de cuentas","docx","1Wdj5FMtS3HV5OI-ne4H5FtQUt1hMG6F2"],
+ legal:["Matriz de requisitos legales","xlsx","1cxiEPLvJd3Krci4o3OESeRIKIkha21Md"],
+ insp:["Lista de chequeo de inspección general de seguridad","docx","1c525iZfSu37LH6fxHgguS9Ux1ECYyphu"],
+ obj:["Objetivos, metas e indicadores del SG-SST","xlsx","1aJiywjZAy9qKo97-xSbsmVC4FyrP1-dM"],
+ autoev:["Autoevaluación de estándares mínimos (calcula el puntaje)","xlsx","18aqKYYU0J8_TGkfzaRc_u-TIZ3KkPx2z"],
+ comun:["Procedimiento de comunicación y reporte de condiciones inseguras","docx","1_tJKvb1_UEwE0Zh6CnfhYf-ASsMHmrLr"],
+ adq:["Procedimiento de adquisiciones con criterios de SST","docx","1rKSmu5_AjWBnw8e1IXAqRU57_BIu4Mjd"],
+ prov:["Evaluación y selección de proveedores y contratistas","xlsx","1pm_AZIRTUd38bCEyLkLmdRKUiyNSX-QL"],
+ cambio:["Procedimiento y formato de gestión del cambio","docx","1t-EcHHfL-63bT9shBJ9YbPgATck_ksOJ"],
+ ext:["Control interno de extintores (con alertas de vencimiento)","xlsx","18YjmbGKTl-8-Nm-28KowleGJhXbRJGcJ"]
+};
+const S=[
+ ["1.1.1","Responsable del Sistema de Gestión de SST","Planear","Recursos",["resp"]],
+ ["1.1.2","Responsabilidades en el Sistema de Gestión de SST","Planear","Recursos",["roles"]],
+ ["1.1.3","Asignación de recursos para el SG-SST","Planear","Recursos",["recursos"]],
+ ["1.1.4","Afiliación al Sistema General de Riesgos Laborales","Planear","Recursos",["afil"]],
+ ["1.1.5","Identificación de trabajadores de alto riesgo y cotización de pensión especial","Planear","Recursos",["alto"]],
+ ["1.1.6","Conformación del COPASST","Planear","Recursos",["copasst"]],
+ ["1.1.7","Capacitación de los integrantes del COPASST","Planear","Recursos",["capcop"]],
+ ["1.1.8","Conformación del Comité de Convivencia Laboral","Planear","Recursos",["ccl"]],
+ ["1.2.1","Programa de capacitación en promoción y prevención","Planear","Capacitación en el SG-SST",["capac"]],
+ ["1.2.2","Inducción y reinducción en SG-SST","Planear","Capacitación en el SG-SST",["indmod"]],
+ ["1.2.3","Responsables del SG-SST con curso virtual de 50 horas","Planear","Capacitación en el SG-SST",[],"No requiere plantilla: la evidencia es el certificado del curso de 50 horas del responsable del SG-SST"],
+ ["2.1.1","Política del SG-SST firmada, fechada y comunicada al COPASST","Planear","Gestión integral",["pol"]],
+ ["2.2.1","Objetivos definidos, claros, medibles y cuantificables","Planear","Gestión integral",["pol","obj"]],
+ ["2.3.1","Evaluación inicial del SG-SST","Planear","Gestión integral",["diag","autoev"]],
+ ["2.4.1","Plan anual de trabajo","Planear","Gestión integral",["plan"]],
+ ["2.5.1","Archivo o retención documental del SG-SST","Planear","Gestión integral",["docproc","maestro"]],
+ ["2.6.1","Rendición de cuentas sobre el desempeño","Planear","Gestión integral",["rendic"]],
+ ["2.7.1","Matriz legal","Planear","Gestión integral",["legal"]],
+ ["2.8.1","Mecanismos de comunicación","Planear","Gestión integral",["comun"]],
+ ["2.9.1","Identificación y evaluación para la adquisición de bienes y servicios","Planear","Gestión integral",["adq"]],
+ ["2.10.1","Evaluación y selección de proveedores y contratistas","Planear","Gestión integral",["prov"]],
+ ["2.11.1","Gestión del cambio","Planear","Gestión integral",["cambio"]],
+ ["3.1.1","Descripción sociodemográfica y diagnóstico de condiciones de salud","Hacer","Condiciones de salud en el trabajo",["perfil"]],
+ ["3.1.2","Actividades de promoción y prevención en salud","Hacer","Condiciones de salud en el trabajo",["pyp"]],
+ ["3.1.3","Información al médico de los perfiles de cargo","Hacer","Condiciones de salud en el trabajo",["profes"]],
+ ["3.1.4","Evaluaciones médicas ocupacionales","Hacer","Condiciones de salud en el trabajo",["procemo","ctlemo"]],
+ ["3.1.5","Custodia de historias clínicas","Hacer","Condiciones de salud en el trabajo",["procemo"]],
+ ["3.1.6","Restricciones y recomendaciones médico-laborales","Hacer","Condiciones de salud en el trabajo",["restr","ctlemo"]],
+ ["3.1.7","Estilos de vida y entornos de trabajo saludables","Hacer","Condiciones de salud en el trabajo",["pyp"]],
+ ["3.1.8","Agua potable, servicios sanitarios y disposición de basuras","Hacer","Condiciones de salud en el trabajo",["saneam"]],
+ ["3.1.9","Eliminación adecuada de residuos sólidos, líquidos o gaseosos","Hacer","Condiciones de salud en el trabajo",["saneam"]],
+ ["3.2.1","Reporte de accidentes de trabajo y enfermedades laborales","Hacer","Registro, reporte e investigación",["reporte"]],
+ ["3.2.2","Investigación de incidentes, accidentes y enfermedades laborales","Hacer","Registro, reporte e investigación",["invest"]],
+ ["3.2.3","Registro y análisis estadístico de incidentes, accidentes y enfermedades","Hacer","Registro, reporte e investigación",["indic"]],
+ ["3.3.1","Medición de la frecuencia de la accidentalidad","Hacer","Mecanismos de vigilancia",["indic"]],
+ ["3.3.2","Medición de la severidad de la accidentalidad","Hacer","Mecanismos de vigilancia",["indic"]],
+ ["3.3.3","Medición de la mortalidad por accidentes de trabajo","Hacer","Mecanismos de vigilancia",["indic"]],
+ ["3.3.4","Medición de la prevalencia de enfermedad laboral","Hacer","Mecanismos de vigilancia",["indic"]],
+ ["3.3.5","Medición de la incidencia de enfermedad laboral","Hacer","Mecanismos de vigilancia",["indic"]],
+ ["3.3.6","Medición del ausentismo por causa médica","Hacer","Mecanismos de vigilancia",["indic"]],
+ ["4.1.1","Metodología para la identificación de peligros y valoración de riesgos","Hacer","Identificación de peligros",["procipvr","ipvr"]],
+ ["4.1.2","Identificación de peligros con participación de todos los niveles","Hacer","Identificación de peligros",["ipvr"]],
+ ["4.1.3","Identificación de sustancias carcinógenas o con toxicidad aguda","Hacer","Identificación de peligros",["quim"]],
+ ["4.1.4","Realización de mediciones ambientales","Hacer","Identificación de peligros",["medic"]],
+ ["4.2.1","Implementación de medidas de prevención y control","Hacer","Medidas de prevención y control",["interv"]],
+ ["4.2.2","Verificación de la aplicación de las medidas de prevención y control","Hacer","Medidas de prevención y control",["interv"]],
+ ["4.2.3","Elaboración de procedimientos, instructivos y protocolos","Hacer","Medidas de prevención y control",["ats"]],
+ ["4.2.4","Inspecciones a instalaciones, maquinaria o equipos con el COPASST","Hacer","Medidas de prevención y control",["insp"]],
+ ["4.2.5","Mantenimiento periódico de instalaciones, equipos y herramientas","Hacer","Medidas de prevención y control",["mtto"]],
+ ["4.2.6","Entrega de elementos de protección personal y capacitación en su uso","Hacer","Medidas de prevención y control",["epp"]],
+ ["5.1.1","Plan de prevención, preparación y respuesta ante emergencias","Hacer","Gestión de amenazas",["pemerg","ext"]],
+ ["5.1.2","Brigada de prevención, preparación y respuesta ante emergencias","Hacer","Gestión de amenazas",["brig"]],
+ ["6.1.1","Definición de indicadores del SG-SST","Verificar","Gestión y resultados",["indsg"]],
+ ["6.1.2","Auditoría anual","Verificar","Gestión y resultados",["audprog","audinf"]],
+ ["6.1.3","Revisión anual por la alta dirección","Verificar","Gestión y resultados",["revdir"]],
+ ["6.1.4","Planificación de la auditoría con el COPASST","Verificar","Gestión y resultados",["audprog"]],
+ ["7.1.1","Acciones preventivas y correctivas con base en los resultados del SG-SST","Actuar","Mejoramiento",["acpm","procacpm"]],
+ ["7.1.2","Acciones de mejora conforme a la revisión de la alta dirección","Actuar","Mejoramiento",["acpm","revdir"]],
+ ["7.1.3","Acciones de mejora con base en investigaciones de accidentes y enfermedades","Actuar","Mejoramiento",["acpm"]],
+ ["7.1.4","Elaboración del plan de mejoramiento","Actuar","Mejoramiento",["acpm","autoev"]]
+];
+
+const ORDER=["Planear","Hacer","Verificar","Actuar"];
+let cic="";
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+const has=s=>s[4].length||s[5];
+const done=S.filter(has).length;
+document.getElementById("kitN").textContent=done;
+document.getElementById("kitL").textContent="de "+S.length+" estándares con plantilla disponible";
+document.getElementById("pfill").style.width=(done/S.length*100)+"%";
+const cyEl=document.getElementById("cycles");
+ORDER.forEach(c=>{const tot=S.filter(s=>s[2]===c).length, ok=S.filter(s=>s[2]===c&&has(s)).length;
+ const b=document.createElement("button");b.type="button";b.className="cyc";b.dataset.c=c;
+ b.innerHTML=`<div class="k">${c.toUpperCase()}</div><b>${ok}/${tot}</b><span>${ok===tot?"Ciclo completo":"estándares con plantilla"}</span>`;
+ b.onclick=()=>{cic=(cic===c?"":c);[...cyEl.children].forEach(x=>x.classList.toggle("on",x.dataset.c===cic));openKit(true);render();};
+ cyEl.appendChild(b);});
+const panel=document.getElementById("kitPanel"), kbtn=document.getElementById("kitBtn");
+function openKit(force){const o=force===true?true:!panel.classList.contains("open");panel.classList.toggle("open",o);
+ kbtn.lastChild.textContent=o?"Ocultar plantillas":"Explorar y descargar plantillas";if(o)render();}
+kbtn.onclick=()=>openKit();
+const fileHtml=k=>{const [t,ext,id]=F[k];const xl=ext.startsWith("xl");
+ return `<a class="file" href="https://drive.google.com/uc?export=download&id=${id}" target="_blank" rel="noopener"><em style="background:${xl?"#217346":"#2B579A"}">${ext.toUpperCase()}</em>${t}</a>`};
+function render(){
+ const q=norm(document.getElementById("q").value.trim()), only=document.getElementById("only").checked;
+ const list=S.filter(s=>(!cic||s[2]===cic)&&(!only||has(s))&&(!q||norm(s[0]+" "+s[1]+" "+s[3]+" "+s[4].map(k=>F[k][0]).join(" ")).includes(q)));
+ let html="";
+ ORDER.forEach(c=>{const g=list.filter(s=>s[2]===c);if(!g.length)return;
+  html+=`<div class="ciclo"><h4>${c}</h4>`+g.map(s=>`<div class="std"><div class="code">${s[0]}</div><div><div class="std-name">${s[1]}<small>${s[3]}</small></div>${s[4].length?`<div class="files">${s[4].map(fileHtml).join("")}</div>`:(s[5]?`<span class="soon">${s[5]}</span>`:`<span class="soon">Plantilla próximamente</span>`)}</div></div>`).join("")+`</div>`;});
+ document.getElementById("stds").innerHTML=html;
+ document.getElementById("empty").style.display=list.length?"none":"block";
+}
+document.getElementById("q").addEventListener("input",render);
+document.getElementById("only").addEventListener("change",render);
+document.getElementById("kform").addEventListener("submit",e=>{
+ e.preventDefault();
+ const n=document.getElementById("kn").value.trim(), em=document.getElementById("ke").value.trim();
+ const msg=`Hola Karleth${n?", soy "+n:""}${em?" ("+em+")":""}. Descargué el kit de plantillas de la Resolución 0312 y quiero recibir un aviso cuando lo actualice.`;
+ window.open("https://wa.me/573182827140?text="+encodeURIComponent(msg),"_blank");
+});
+document.getElementById("cform").addEventListener("submit",e=>{
+ e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ const msg=`Hola Karleth, soy ${v("n")}${v("e")?" ("+v("e")+")":""}. Me interesa: ${v("s")}. ${v("m")}`;
+ const url="https://wa.me/573182827140?text="+encodeURIComponent(msg);
+ const alt=document.getElementById("wa-alt");alt.style.display="block";
+ alt.innerHTML=`Si WhatsApp no se abrió, <a href="${url}" target="_blank" rel="noopener"><b>toque aquí para enviar su mensaje</b></a> o escriba al 318 282 7140.`;
+ window.open(url,"_blank");
+});
+</script>
+</body>
+</html>
